@@ -1,0 +1,56 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	min-height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 20px;
+	font-family: Arial, sans-serif;
+	background-color: ##eef2f7;
+	color: #1f2937;
+}
+
+.card {
+	width: 100%;
+	max-width: 420px;
+	padding: 30px;
+	background-color: #ffffff;
+	border-radius: 12px;
+	box-shadows: 0 8px 24px rgba(0,0,0,0.1);
+	text-align: center;
+}
+
+h1 {
+	font-size: 22px;
+	margin-bottom: 10px;
+}
+
+.formula {
+	margin-bottom: 20px;
+	color: #6b7280;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	text-align: left;
+}
+
+td {
+	padding: 10px 6px;
+	border-bottom: 1px solid #e5e7eb;
+}
+
+td:last-child {
+	text-align: right;
+}
+
+.result {
+	font-weight: bold;
+	color: #15803d;
+}

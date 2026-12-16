@@ -1,0 +1,15 @@
+const principal=10000;
+const rate=5;
+const timesCompounded=4;
+const time=3;
+const r=rate/100;
+const amount=principal*(1+r/timesCompounded)**(timesCompounded*time);
+const compoundInterest=amount-principal;
+console.log('The compound interest after ${time} years is: ${compoundInterest.toFixed(2)}');
+console.log('The total amount after ${time} years is: ${amount.toFixed(2)}');
+document.getElementById("principal").textContent = `₹${principal}`;
+document.getElementById("rate").textContent = `${rate}%`;
+document.getElementById("frequency").textContent = timesCompounded;
+document.getElementById("time").textContent = `${time} years`;
+document.getElementById("interest").textContent = `₹${compoundInterest.toFixed(2)}`;
+document.getElementById("amount").textContent = `₹${amount.toFixed(2)}`;
